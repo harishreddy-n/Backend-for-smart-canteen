@@ -1,0 +1,22 @@
+server:
+  port: 5000
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:3000/smartcanteen
+    username: postgres
+    password: hreddyn@625
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+jwt:
+  secret: smartecocanteen_super_secret_key_for_jwt_authentication_2024
+  expiration: 86400000
